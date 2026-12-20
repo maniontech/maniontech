@@ -6,11 +6,11 @@ I'm an operations and technical testing professional transitioning into software
 
 ## Selected work
 
-- **Cerberus** — Local-first personal command center, with public data aggregation, timestamped caching, offline fallbacks, and local AI workflows.
-- **Nexus** — Unified macOS dashboard entry point, with shell integration, preflight checks, version validation, backups, and recoverable updates.
-- **Walter** — Experimental market research and paper-trading simulation, with public quote validation, SQLite-backed history, decision logging, and modeled execution costs.
+- **[Cerberus](https://github.com/maniontech/cerberus)** — Local-first personal command center, with public data aggregation, timestamped caching, offline fallbacks, and local AI workflows.
+- **[Nexus](https://github.com/maniontech/nexus)** — Unified macOS dashboard entry point, with shell integration, preflight checks, version validation, backups, and recoverable updates.
+- **[Walter](https://github.com/maniontech/walter)** — Experimental market research and paper-trading simulation, with public quote validation, SQLite-backed history, decision logging, and modeled execution costs.
 
-These are personal projects under active development. I define the requirements, direct AI-assisted implementations, operate the applications, and iterate through testing and feedback.
+Each linked repository includes a sanitized, runnable public demonstration, an automated test suite, and a technical case study. These are personal projects under active development; the demos are not the private installations. I define the requirements, direct AI-assisted implementations, operate the applications, and iterate through testing and feedback.
 
 ## Technologies and interests
 
